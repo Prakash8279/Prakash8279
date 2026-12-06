@@ -1,95 +1,154 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prakash8279/Prakash8279/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Prakash8279/Prakash8279/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Prakash8279/Prakash8279/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
 
-<h1 align="center">👋 Hi, I'm Prakash Kumar</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,50:123B64,100:38BDF8&amp;height=220&amp;section=header&amp;text=Prakash%20Kumar&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Full-Stack%20Development%20%7C%20Mobile%20Apps%20%7C%20Security&amp;descSize=16&amp;descAlignY=60" width="100%" alt="Prakash Kumar — Full-Stack Development, Mobile Apps and Security" />
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student;Full-Stack+(MERN)+Developer;Cryptography+Enthusiast;Android+%26+Web+Developer" alt="Typing SVG" />
-  </a>
-</div>
+### Building useful software. Learning how systems work.
 
-<div align="center">
-  <i>An Enthusiastic and detail-oriented second-year B.Tech CSE student with a strong foundation in Programming and web development.</i>
-</div>
+B.Tech Computer Science student · Full-stack developer · Cryptography enthusiast
 
-<br/>
+I build web and mobile applications for real-world workflows,<br/>
+with a growing focus on backend engineering, performance and security.
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Prakash8279&label=Profile%20Views&color=0e75b6&style=flat-square&animation=pulse" alt="Visitor Count" />
+<p>
+  <a href="https://prakash-portfolio-eta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=38BDF8" alt="Visit my portfolio" /></a>
+  <a href="mailto:prakashthakur2k5@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&amp;logo=gmail&amp;logoColor=38BDF8" alt="Email Prakash" /></a>
+  <a href="https://github.com/Prakash8279?tab=repositories"><img src="https://img.shields.io/badge/Explore_My_Work-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="Explore my GitHub repositories" /></a>
+</p>
+
+**Web applications &nbsp; / &nbsp; Mobile experiences &nbsp; / &nbsp; Systems & security**
+
 </div>
 
 ---
 
-### 🎯 About Me
+## A little about me
 
-I am deeply passionate about building secure, high-performance systems and user-friendly applications. I enjoy diving deep into software engineering performance testing, exploring the fascinating world of cryptography (including AES algorithms and cache-timing attacks), and managing web hosting environments via VPS.
+I'm **Prakash Kumar**, a developer who enjoys turning practical problems into usable applications. My work spans school administration, healthcare workflows, hostel management and accessible learning. I like understanding the full journey: the interface people use, the API behind it, the data it manages and the environment it runs in.
 
-- 🔭 I’m currently building a comprehensive **School Management System** using the MERN stack, featuring detailed fee management and dedicated student/teacher modules.
-- 🌱 I’m currently advancing my skills in **Kali Linux**, **C/C++ IPC**, and expanding my knowledge of low-level system vulnerabilities.
-- 👨‍💻 I previously collaborated on a team of 6 to build **VIDYAVAANI**, a Sign-Language Learning App that enhanced learning outcomes by 70%.
-- 📫 How to reach me: **prakashthakur2k5@gmail.com** | **+91 7323074966**
+- **Building:** school management software with fee management and student/teacher modules.
+- **Exploring:** cryptography, AES, cache-timing behavior and performance testing.
+- **Learning:** Linux, C/C++ inter-process communication and the foundations of secure systems.
+- **Beyond the code:** hackathons, team projects and deploying applications on VPS infrastructure.
+
+## Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / BookMyDoctor24
+**Healthcare & clinic workflows**
+
+A healthcare platform covering doctor discovery, appointment booking, OPD queues and clinical records, with dedicated experiences for patients, doctors and clinic staff.
+
+`React` `Node.js` `Express` `PostgreSQL` `Redis` `Flutter`
+
+<a href="https://github.com/Prakash8279/bookMyDoctor"><strong>Explore repository →</strong></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / RNT School
+**School administration**
+
+A school management project with separate frontend and backend code, fee management work, database migration resources and deployment configuration.
+
+`TypeScript` `School Management` `Fee Workflows` `Deployment`
+
+<a href="https://github.com/Prakash8279/rntschool"><strong>Explore repository →</strong></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / Hostel Management
+**Hostel & PG operations**
+
+A full-stack application for managing hostels and paying guest accommodation, including user authentication and an administration dashboard.
+
+`JavaScript` `Full-Stack` `Authentication` `Admin Dashboard`
+
+<a href="https://github.com/Prakash8279/hostal-management"><strong>Explore repository →</strong></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / Cache Timing Study
+**Cryptography & systems exploration**
+
+A C-based exploration of cache-timing behavior, with separate programs for ciphertext handling, correlation, search and experimentation.
+
+`C` `Cryptography` `Cache Timing` `Systems`
+
+<a href="https://github.com/Prakash8279/cachetimmingattack"><strong>Explore repository →</strong></a>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Prakash8279/weatherapp">Weather App</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Prakash8279/prakash-Portfolio">Portfolio Source</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Prakash8279?tab=repositories">All Repositories →</a>
+</p>
+
+## Skills & tools
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | JavaScript · TypeScript · C · C++ · Python · Java |
+| **Web development** | React · Node.js · Express · HTML · CSS |
+| **Mobile development** | React Native · Java/Kotlin · Flutter |
+| **Data & backend** | MongoDB · MySQL · PostgreSQL · Redis · REST APIs |
+| **Systems & deployment** | Linux · Kali Linux · VPS hosting · Docker |
+| **Interests** | Cryptography · Performance testing · Accessible technology |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&amp;logo=typescript&amp;logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&amp;logo=nodedotjs&amp;logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&amp;logo=postgresql&amp;logoColor=74B2DB" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&amp;logo=mongodb&amp;logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Linux-0F172A?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" alt="Linux" />
+</p>
+
+## Team projects & hackathons
+
+**VIDYAVAANI — Sign-language learning**  
+Collaborated in a team of six on an application focused on making sign-language learning more accessible.
+
+**Proactive Blur Lock — AI digital safety**  
+Built a VPN Service-based browsing safety project using Java/Kotlin and PyTorch Mobile.
+
+**AI prototypes**  
+Worked on agriculture and career-guidance models during 24-hour hackathons.
+
+| Event | Achievement |
+| :--- | :--- |
+| Smart India Hackathon 2024 & 2025 | Internal qualifier |
+| SU Reverse Coding | **2nd place** |
+| SU Code Blaze | **3rd place** |
+
+## What I'm focusing on next
+
+- Strengthening backend design, database workflows and API development.
+- Improving deployment practices and application performance.
+- Connecting systems knowledge with more secure application development.
 
 ---
-
-### 🏆 GitHub Trophies
 
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Prakash8279&theme=radical&row=1&column=6&margin-w=15" alt="Prakash's Trophies" />
-  </a>
-</div>
 
----
+### Have a project to discuss?
 
-### 🛠️ Tech Stack & Tools
+I'm interested in conversations about web applications, mobile development,<br/>
+accessible learning tools and practical software engineering.
 
-**Languages & Logic:**
-<br/>
-<img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+**[View my portfolio](https://prakash-portfolio-eta.vercel.app)** &nbsp; · &nbsp; **[Get in touch](mailto:prakashthakur2k5@gmail.com)**
 
-**Web & Mobile Development:**
-<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React JS"/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node JS"/>
-<img src="https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express JS"/>
+<sub>Thanks for visiting — take a look at the projects, explore the code and say hello.</sub>
 
-**Databases, OS & Hosting:**
-<br/>
-<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" alt="Kali Linux"/>
-<img src="https://img.shields.io/badge/VPS_Hosting-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="VPS Hosting"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,50:123B64,100:38BDF8&amp;height=95&amp;section=footer" width="100%" alt="Blue wave footer" />
 
----
-
-### 🚀 Featured Work & Achievements
-
-* **Proactive Blur Lock (AI Digital Safety):** Built a VPN Service-based monitoring system for safe browsing using Java/Kotlin and PyTorch Mobile.
-* **Hackathons & Coding:** * Smart India Hackathon 2024 & 2025 (Internal Qualifier).
-  * 2nd rank in SU REVERSE CODING and 3rd rank in SU Code Blaze.
-  * Built AI models for agriculture and career guidance during 24-Hour Hackathons.
-
----
-
-### 📊 GitHub Stats & Streak
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prakash8279&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prakash8279&theme=radical&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer" width="100%"/>
 </div>
