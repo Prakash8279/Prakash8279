@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,50:123B64,100:38BDF8&amp;height=220&amp;section=header&amp;text=Prakash%20Kumar&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Full-Stack%20Development%20%7C%20Mobile%20Apps%20%7C%20Security&amp;descSize=16&amp;descAlignY=60" width="100%" alt="Prakash Kumar — Full-Stack Development, Mobile Apps and Security" />
 
+<p align="center">
+  <a href="https://github.com/Prakash8279"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=65&amp;lines=Full-Stack+Developer;Web+%26+Mobile+App+Builder;Exploring+Cryptography+%26+Systems;Turning+Ideas+Into+Working+Software" width="100%" alt="Animated intro: Full-Stack Developer; Web and Mobile App Builder; Exploring Cryptography and Systems" /></a>
+</p>
+
 ### Building useful software. Learning how systems work.
 
 B.Tech Computer Science student · Full-stack developer · Cryptography enthusiast
@@ -95,6 +99,10 @@ A C-based exploration of cache-timing behavior, with separate programs for ciphe
 
 ## Skills & tools
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,c,cpp,python,java,react,nodejs,express,mongodb,mysql,postgres,redis,flutter,linux,docker&amp;theme=dark&amp;perline=8" alt="JavaScript, TypeScript, C, C++, Python, Java, React, Node.js, Express, MongoDB, MySQL, PostgreSQL, Redis, Flutter, Linux and Docker" />
+</p>
+
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | JavaScript · TypeScript · C · C++ · Python · Java |
@@ -130,6 +138,25 @@ Worked on agriculture and career-guidance models during 24-hour hackathons.
 | SU Reverse Coding | **2nd place** |
 | SU Code Blaze | **3rd place** |
 
+## GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/Prakash8279?tab=overview"><img src="https://streak-stats.demolab.com?user=Prakash8279&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0B1220&amp;ring=38BDF8&amp;fire=38BDF8&amp;currStreakLabel=38BDF8" width="90%" alt="Prakash's total contributions, current streak and longest contribution streak" /></a>
+
+<a href="https://github.com/Prakash8279?tab=overview"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Prakash8279&amp;theme=github_dark" width="100%" alt="Prakash's GitHub contribution summary" /></a>
+
+### A little code, a little progress, every day.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prakash8279/Prakash8279/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Prakash8279/Prakash8279/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Prakash8279/Prakash8279/output/github-contribution-grid-snake.svg" width="100%" alt="An animated snake eating Prakash's GitHub contribution grid" />
+</picture>
+
+<sub>Built one commit at a time.</sub>
+
+</div>
 ## What I'm focusing on next
 
 - Strengthening backend design, database workflows and API development.
